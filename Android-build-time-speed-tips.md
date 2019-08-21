@@ -8,3 +8,20 @@ The Windows Search indexer might be indexing your project, which is unnecessary.
 # Re-install Windows
 
 If you're experiencing deploy times of 3-4 minutes like I was, completely wiping my PC and re-installing Windows and everything else dramatically changed things (went down to 55 seconds).
+
+
+# Remaining bottleneck
+
+The last remaining bottleneck seems to be that the Dex Fast Deployment isn't utilized, in the build logs, it is set to false. Xamarin Docs claim this can happen on devices where ADB blocks access to `/data/data`, but I couldn't figure out how to fix that
+
+
+# Things that didn't work
+
+* Enabling aapt2
+  * It didn't seem to deploy any faster
+* Scoping the <AndroidSupportedAbis> to just the device one (arm64-v8a)
+  * No time difference
+* <AndroidExplicitCache>True</AndroidExplicitCache>
+  * No time difference
+* Changing csproj booleans from `True` to `true` (since that's what it seems to prefer)
+  * No time difference
