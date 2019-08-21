@@ -12,7 +12,7 @@ If you're experiencing deploy times of 3-4 minutes like I was, completely wiping
 
 # Remaining bottleneck
 
-The last remaining bottleneck seems to be that the Dex Fast Deployment isn't utilized, in the build logs, it is set to false. Xamarin Docs claim this can happen on devices where ADB blocks access to `/data/data`, but I couldn't figure out how to fix that. Maybe something else is causing it to be false? Idk what else it could be
+The last remaining bottleneck seems to be that the Dex Fast Deployment isn't utilized, in the build logs, it is set to false. Xamarin Docs claim this can happen on devices where ADB blocks access to `/data/data`, but I couldn't figure out how to fix that. Even a brand new Xamarin project, this ends up being false in the build logs, so I think it's just a limitation of my device.
 
 
 # Things that didn't work
@@ -33,3 +33,4 @@ The last remaining bottleneck seems to be that the Dex Fast Deployment isn't uti
 
 * Set Linking to None
   * Even though I read somewhere that Sdk linking is faster, None seems to be faster (and is what a new Xamarin project defaults to)
+* Enabled aapt2 (maybe it is marginally faster? It's default for new Xamarin projects)
