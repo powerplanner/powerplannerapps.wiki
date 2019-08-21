@@ -25,3 +25,5 @@ The last remaining bottleneck seems to be that the Dex Fast Deployment isn't uti
   * No time difference
 * Changing csproj booleans from `True` to `true` (since that's what it seems to prefer)
   * No time difference
+* Removing the MultiDex from the AppManfiest
+  * No difference
