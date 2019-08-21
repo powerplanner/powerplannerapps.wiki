@@ -27,3 +27,9 @@ The last remaining bottleneck seems to be that the Dex Fast Deployment isn't uti
   * No time difference
 * Removing the MultiDex from the AppManfiest
   * No difference
+
+
+# Things I did in the project to increase build speeds
+
+* Set Linking to None
+  * Even though I read somewhere that Sdk linking is faster, None seems to be faster (and is what a new Xamarin project defaults to)
