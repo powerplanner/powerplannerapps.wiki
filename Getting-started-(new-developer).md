@@ -1,0 +1,71 @@
+Here's detailed instructions on how to set up a fresh machine to build Power Planner.
+
+# 1. Install Visual Studio 2019
+
+The community version should be fine. When installing, make sure to select the following two workloads...
+
+* Universal Windows Platform
+* Mobile development with .NET (Xamarin)
+
+![Workloads](https://user-images.githubusercontent.com/13246069/63476440-b4f86800-c435-11e9-8c40-5437d1554f2f.JPG)
+
+Then at the top, switch to **Individual components**, and select the **.NET Portable Library targeting pack**.
+
+![PortableLibraries](https://user-images.githubusercontent.com/13246069/63476453-c5a8de00-c435-11e9-872c-44e592dddf34.JPG)
+
+That's it!
+
+
+# 2. Install GitHub for Desktop
+
+This is sometimes my preferred Git client, you can use something else if you'd like. Install it here: https://desktop.github.com/
+
+
+# 3. Install git
+
+You'll need command-line git access, so install git if you haven't: https://git-scm.com/downloads
+
+**REBOOT** after installation, otherwise git won't be in your command path.
+
+
+# 4. Clone repository
+
+Go to https://github.com/powerplanner/powerplannerapps and click **Clone or Download** and then click **Open in Desktop**. Complete cloning in the desktop app.
+
+# 5. Clone submodules
+
+In the GitHub Desktop app, go to Repository -> Open in Command Prompt
+
+![image](https://user-images.githubusercontent.com/13246069/63476716-f50c1a80-c436-11e9-840d-fd90dfe06eae.png)
+
+Then, in the command prompt, type
+
+```
+git submodule update --init --recursive
+```
+
+Go ahead and close the command prompt.
+
+
+# 6. Apply secrets
+
+In the GitHub Desktop app, go to Repository -> Show in Explorer
+
+![image](https://user-images.githubusercontent.com/13246069/63476772-2edd2100-c437-11e9-8c75-f2851be58aab.png)
+
+Then, right click **ApplySecrets.ps1** and click **Run with PowerShell**.
+
+![image](https://user-images.githubusercontent.com/13246069/63476828-6cda4500-c437-11e9-83a5-5bb623b562f8.png)
+
+
+# 7. Open the solution
+
+Launch **PowerPlannerApps.sln** (ignore the UWP solution, even if you're developing UWP, it's just for the build server).
+
+
+# 8. Select startup project
+
+Make sure correct configuration and start up project is selected. You'll be able to build and deploy Android and Windows (UWP), but you won't be able to build or deploy iOS (that requires a Mac computer).
+
+
+# 9. Deploy!
