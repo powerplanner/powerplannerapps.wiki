@@ -63,9 +63,25 @@ Then, right click **ApplySecrets.ps1** and click **Run with PowerShell**.
 Launch **PowerPlannerApps.sln** (ignore the UWP solution, even if you're developing UWP, it's just for the build server).
 
 
-# 8. Select startup project
+# 8. Select startup project and deploy!
+
+![image](https://user-images.githubusercontent.com/13246069/63477029-1e797600-c438-11e9-8d8d-17acac215af1.png)
 
 Make sure correct configuration and start up project is selected. You'll be able to build and deploy Android and Windows (UWP), but you won't be able to build or deploy iOS (that requires a Mac computer).
 
+## UWP
 
-# 9. Deploy!
+1. Set the start up project to `PowerPlannerUWP (Universal Windows)`, and ensure the build config is set to `Debug` and architecture is one of `x86` or `x64`
+1. Click **Local Machine** to deploy!
+
+
+## Android
+
+1. Set the start up project to `PowerPlannerDroid`, and ensure the build config is set to `Debug (Droid)` (important that it must be the `(Droid)` config) and architecture is `Any CPU`
+1. Click **Local Machine** to deploy!
+
+
+## iOS
+
+1. Set the start up project to `PowerPlanneriOS`, and ensure the build config is set to `Debug` and architecture is `Any CPU`
+1. Click **Local Machine** to deploy!
