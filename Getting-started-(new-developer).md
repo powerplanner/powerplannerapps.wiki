@@ -15,6 +15,13 @@ Then at the top, switch to **Individual components**, and select the **.NET Port
 
 That's it!
 
+## Enable Windows Hyper-V
+
+If you're going to build the Android app, and want to use the emulator, you need to enable Hyper-V...
+
+1. Open Start, search for "Turn Windows features on or off"
+2. Enable "Windows Hypervisor Platform"
+
 
 # 2. Install GitHub for Desktop
 
