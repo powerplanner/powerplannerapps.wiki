@@ -9,10 +9,6 @@ The community version should be fine. When installing, make sure to select the f
 
 ![Workloads](https://user-images.githubusercontent.com/13246069/63476440-b4f86800-c435-11e9-8c40-5437d1554f2f.JPG)
 
-Then at the top, switch to **Individual components**, and select the **.NET Portable Library targeting pack**.
-
-![PortableLibraries](https://user-images.githubusercontent.com/13246069/63476453-c5a8de00-c435-11e9-872c-44e592dddf34.JPG)
-
 That's it!
 
 ## Enable Windows Hyper-V
