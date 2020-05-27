@@ -87,4 +87,5 @@ Make sure correct configuration and start up project is selected. You'll be able
 ## iOS
 
 1. Set the start up project to `PowerPlanneriOS`, and ensure the build config is set to `Debug` and architecture is `Any CPU`
+1. Note that you'll also need a Mac paired with Visual Studio for Mac and XCode
 1. Click **Local Machine** to deploy!
