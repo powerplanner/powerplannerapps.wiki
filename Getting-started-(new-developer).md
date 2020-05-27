@@ -11,9 +11,9 @@ The community version should be fine. When installing, make sure to select the f
 
 That's it!
 
-## Enable Windows Hyper-V
+## Optional: Enable Windows Hyper-V
 
-If you're going to build the Android app, and want to use the emulator, you need to enable Hyper-V...
+If you're going to build the Android app AND want to use the emulator rather than your physical device, you need to enable Hyper-V...
 
 1. Open Start, search for "Turn Windows features on or off"
 2. Enable "Windows Hypervisor Platform"
