@@ -35,7 +35,13 @@ You'll need command-line git access, so install git if you haven't: https://git-
 
 Go to https://github.com/powerplanner/powerplannerapps and click **Clone or Download** and then click **Open in Desktop**. Complete cloning in the desktop app.
 
-# 5. Clone submodules
+# 5. Create a topic branch
+
+Create a new branch for your work. The most popular naming convention is `yourusername/yourfeature`.
+
+![image](https://user-images.githubusercontent.com/13246069/92531069-79684180-f1e2-11ea-8f12-82f95d763f8e.png)
+
+# 6. Clone submodules
 
 In the GitHub Desktop app, go to Repository -> Open in Command Prompt
 
@@ -50,7 +56,7 @@ git submodule update --init --recursive
 Go ahead and close the command prompt.
 
 
-# 6. Apply secrets
+# 7. Apply secrets
 
 In the GitHub Desktop app, go to Repository -> Show in Explorer
 
@@ -61,12 +67,12 @@ Then, right click **ApplySecrets.ps1** and click **Run with PowerShell**.
 ![image](https://user-images.githubusercontent.com/13246069/63476828-6cda4500-c437-11e9-83a5-5bb623b562f8.png)
 
 
-# 7. Open the solution
+# 8. Open the solution
 
 Launch **PowerPlannerApps.sln** (ignore the UWP solution, even if you're developing UWP, it's just for the build server).
 
 
-# 8. Select startup project and deploy!
+# 9. Select startup project and deploy!
 
 ![image](https://user-images.githubusercontent.com/13246069/63477029-1e797600-c438-11e9-8d8d-17acac215af1.png)
 
