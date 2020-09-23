@@ -2,7 +2,7 @@ Here's detailed instructions on how to set up a fresh machine to build Power Pla
 
 # 1. Install Visual Studio 2019
 
-The community version should be fine. When installing, make sure to select the following two workloads...
+The [community version](https://visualstudio.microsoft.com/downloads/) should be fine. When installing, make sure to select the following two workloads...
 
 * Universal Windows Platform
 * Mobile development with .NET (Xamarin)
