@@ -58,7 +58,15 @@ Go ahead and close the command prompt.
 
 # 7. Apply secrets
 
-In the GitHub Desktop app, go to Repository -> Show in Explorer
+First, you have to allow PowerShell scrips on your PC...
+
+Open PowerShell as an admin, and execute...
+
+```
+Set-ExecutionPolicy -ExecutionPolicy Unrestricted
+```
+
+Then, in the GitHub Desktop app, go to Repository -> Show in Explorer
 
 ![image](https://user-images.githubusercontent.com/13246069/63476772-2edd2100-c437-11e9-8c75-f2851be58aab.png)
 
