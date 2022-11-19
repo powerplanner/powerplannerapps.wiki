@@ -1,6 +1,6 @@
 Here's detailed instructions on how to set up a fresh machine (assuming a Windows PC, not Mac) to build Power Planner.
 
-# 1. Install Visual Studio 2019
+# 1. Install Visual Studio 2022
 
 The [community version](https://visualstudio.microsoft.com/downloads/) should be fine. When installing, make sure to select the following two workloads...
 
